@@ -1,0 +1,7 @@
+.venv/
+LLMFI/
+cuSZp/
+runs/
+__pycache__/
+*.npy
+/*.jsonl
